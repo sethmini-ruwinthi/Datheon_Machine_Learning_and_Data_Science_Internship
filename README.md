@@ -56,5 +56,5 @@ A collection of four end-to-end machine learning and natural language processing
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repository-url>
-   cd <your-repository-folder>
+   git clone (https://github.com/sethmini-ruwinthi/Datheon_Machine_Learning_and_Data_Science_Internship.git)
+   
